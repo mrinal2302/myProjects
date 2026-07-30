@@ -16,10 +16,12 @@ public class MessageController {
     public MessageController(KafkaProducerService kafkaProducerService) {
         this.kafkaProducerService = kafkaProducerService;
     }
-    //http:localhost:8080/api/v1/kafka/publish?message=hello ji
+
     @GetMapping("/publish")
     public ResponseEntity<String> publish(@RequestParam("message") String message){
         kafkaProducerService.sendMessage(message);
         return ResponseEntity.ok("Message sent to the topic");
     }
+
 }
+//http:localhost:8080/api/v1/kafka/publish?message=hello ji

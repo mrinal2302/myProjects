@@ -12,6 +12,7 @@ public class KafkaConsumerService {
 
     @KafkaListener(topics = "test",groupId = "myGroup")
     public void consume(String message){
+
         log.info(String.format("Message recieved %s",message));
     }
 }

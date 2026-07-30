@@ -13,4 +13,11 @@ public class KafkaTopicConfig {
                 .partitions(10)//split topic into 10 partitions
                 .build();
     }
+
+    @Bean
+    public NewTopic jsonTopics(){
+        return TopicBuilder.name("test_json")
+                .partitions(10)//split topic into 10 partitions
+                .build();
+    }
 }

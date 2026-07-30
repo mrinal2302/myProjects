@@ -12,6 +12,7 @@ public class KafkaProducerService {
     private KafkaTemplate<String,String> kafkaTemplate;
 
     public KafkaProducerService(KafkaTemplate<String, String> kafkaTemplate) {
+
         this.kafkaTemplate = kafkaTemplate;
     }
 
